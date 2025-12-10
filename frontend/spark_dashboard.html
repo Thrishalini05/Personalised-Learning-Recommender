@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Personalized Recommender System – Execution Monitor</title>
+  <style>
+    /* Modern blue & white theme, responsive layout */
+    :root{
+      --bg:#f5f8ff;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --blue-600:#2563eb;
+      --blue-500:#3b82f6;
+      --success:#16a34a;
+      --warning:#d97706;
+      --danger:#ef4444;
+      --glass: rgba(255,255,255,0.8);
+      --card-shadow: 0 6px 18px rgba(34,60,80,0.08);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#f7fbff 0%,var(--bg) 100%);color:#0f172a}
+    .container{max-width:1200px;margin:28px auto;padding:20px}
+
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    header h1{font-size:20px;margin:0}
+    header p{margin:0;color:var(--muted);font-size:13px}
+
+    /* Stat cards */
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}
+    .card{background:var(--card);padding:18px;border-radius:10px;box-shadow:var(--card-shadow);display:flex;align-items:center;gap:12px}
+    .card .icon{width:52px;height:52px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue-500),var(--blue-600));color:white}
+    .card .meta{flex:1}
+    .card .meta .label{font-size:13px;color:var(--muted)}
+    .card .meta .value{font-size:20px;font-weight:700;margin-top:4px}
+
+    /* Table and controls */
+    .table-wrap{background:var(--card);padding:16px;border-radius:10px;box-shadow:var(--card-shadow);margin-bottom:18px}
+    .table-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:12px}
+    .search{display:flex;gap:8px;align-items:center}
+    .search input{padding:8px 10px;border-radius:8px;border:1px solid #e6edf9;background:#fbfdff;min-width:220px}
+    .table-title{font-weight:600}
+    table{width:100%;border-collapse:collapse;font-size:14px}
+    th,td{padding:10px 12px;border-bottom:1px solid #eef2ff;text-align:left}
+    th{background:linear-gradient(180deg,#ffffff,#fbfdff);cursor:pointer;user-select:none}
+    tbody tr:hover{background:#fbfbff}
+    .status{display:inline-block;padding:6px 10px;border-radius:999px;font-weight:600;color:white;font-size:12px}
+    .status.SUCCEEDED{background:var(--success)}
+    .status.RUNNING{background:var(--warning)}
+    .status.FAILED{background:var(--danger)}
+
+    /* Timeline */
+    .timeline-wrap{background:var(--card);padding:16px;border-radius:10px;box-shadow:var(--card-shadow)}
+    .timeline{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+    .timeline-row{display:flex;align-items:center;gap:12px}
+    .timeline-label{min-width:180px;color:var(--muted);font-size:13px}
+    .timeline-bar-wrap{flex:1;background:#f1f7ff;padding:8px;border-radius:8px}
+    .timeline-bar{height:36px;border-radius:6px;background:linear-gradient(90deg,var(--blue-500),var(--blue-600));color:#04316d;font-weight:700;display:flex;align-items:center;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+    /* Responsive */
+    @media (max-width:920px){
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .timeline-label{min-width:130px}
+    }
+    @media (max-width:560px){
+      .cards{grid-template-columns:1fr}
+      .card{flex-direction:row}
+      .timeline-label{display:none}
+      th:nth-child(3),td:nth-child(3){display:none}
+    }
+
+    /* small helper */
+    .muted{color:var(--muted);font-size:13px}
+    .right{margin-left:auto}
+    .sort-indicator{font-size:12px;color:var(--muted);margin-left:6px}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Personalized Recommender System – Execution Monitor</h1>
+        <p class="muted">Monitor job executions, stages and timelines for the recommender pipeline</p>
+      </div>
+    </header>
+
+    <!-- Top statistic cards -->
+    <section class="cards" aria-label="Execution statistics">
+      <div class="card" id="card-total">
+        <div class="icon" aria-hidden="true">📊</div>
+        <div class="meta">
+          <div class="label">Total Jobs Executed</div>
+          <div class="value" id="totalJobs">0</div>
+        </div>
+      </div>
+
+      <div class="card" id="card-completed">
+        <div class="icon" aria-hidden="true">✅</div>
+        <div class="meta">
+          <div class="label">Completed Jobs</div>
+          <div class="value" id="completedJobs">0</div>
+        </div>
+      </div>
+
+      <div class="card" id="card-active">
+        <div class="icon" aria-hidden="true">⚡</div>
+        <div class="meta">
+          <div class="label">Active Jobs</div>
+          <div class="value" id="activeJobs">0</div>
+        </div>
+      </div>
+
+      <div class="card" id="card-duration">
+        <div class="icon" aria-hidden="true">⏱️</div>
+        <div class="meta">
+          <div class="label">Total Execution Time</div>
+          <div class="value" id="totalTime">0s</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Completed Jobs table -->
+    <section class="table-wrap" aria-label="Completed Jobs">
+      <div class="table-header">
+        <div>
+          <div class="table-title">Completed Jobs</div>
+          <div class="muted">List of recent completed and running jobs</div>
+        </div>
+        <div class="search">
+          <input id="searchInput" placeholder="Search jobs by name or status..." aria-label="Search jobs" />
+          <select id="statusFilter" aria-label="Filter by status">
+            <option value="">All statuses</option>
+            <option value="SUCCEEDED">SUCCEEDED</option>
+            <option value="RUNNING">RUNNING</option>
+            <option value="FAILED">FAILED</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="overflow-x:auto">
+        <table id="jobsTable" role="table">
+          <thead>
+            <tr>
+              <th data-key="id">Job ID <span class="sort-indicator">↕</span></th>
+              <th data-key="name">Description <span class="sort-indicator">↕</span></th>
+              <th data-key="submitted">Submitted <span class="sort-indicator">↕</span></th>
+              <th data-key="duration">Duration <span class="sort-indicator">↕</span></th>
+              <th data-key="stages">Stages <span class="sort-indicator">↕</span></th>
+              <th data-key="tasks">Tasks Completed <span class="sort-indicator">↕</span></th>
+              <th data-key="status">Status <span class="sort-indicator">↕</span></th>
+            </tr>
+          </thead>
+          <tbody id="jobsTbody">
+            <!-- JS will populate rows -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Execution Timeline -->
+    <section class="timeline-wrap" aria-label="Execution Timeline">
+      <div class="table-title">Execution Timeline</div>
+      <div class="muted">Timeline visualization showing job execution sequence</div>
+
+      <div class="timeline" id="timeline">
+        <!-- JS will populate timeline rows -->
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    /***** Placeholder dynamic JSON data (can be replaced by API results) *****/
+    const jobs = [
+      {id:0, name:'Load User Data', submitted:'2025-11-24 11:51:15', duration:'1.2s', stages:1, tasks:'8/8', status:'SUCCEEDED'},
+      {id:1, name:'Generate Recommendations', submitted:'2025-11-24 11:52:03', duration:'2.1s', stages:2, tasks:'16/16', status:'SUCCEEDED'},
+      {id:2, name:'Aggregate Metrics', submitted:'2025-11-24 11:52:15', duration:'3.4s', stages:3, tasks:'24/24', status:'SUCCEEDED'},
+      {id:3, name:'Compute Scores', submitted:'2025-11-24 11:52:40', duration:'2.8s', stages:2, tasks:'16/16', status:'SUCCEEDED'},
+      {id:4, name:'Join Enrichments', submitted:'2025-11-24 11:53:20', duration:'4.2s', stages:4, tasks:'32/32', status:'SUCCEEDED'},
+      {id:5, name:'Realtime Stream Process', submitted:'2025-11-24 11:53:40', duration:'6.5s', stages:5, tasks:'48/48', status:'RUNNING'},
+      {id:6, name:'Failed Example Job', submitted:'2025-11-24 11:54:10', duration:'0.6s', stages:1, tasks:'0/8', status:'FAILED'}
+    ];
+
+    // Utility: parse duration string like '1.2s' => numeric seconds
+    function parseDuration(s){
+      if(!s) return 0;
+      const m = s.match(/([0-9]+\.?[0-9]*)/);
+      return m ? parseFloat(m[1]) : 0;
+    }
+
+    // Format seconds to a friendly string
+    function formatTotal(seconds){
+      if(seconds < 1) return (seconds*1000).toFixed(0) + 'ms';
+      if(seconds < 60) return seconds.toFixed(1) + 's';
+      const mins = Math.floor(seconds/60);
+      const sec = (seconds%60).toFixed(0);
+      return `${mins}m ${sec}s`;
+    }
+
+    // Render stats cards
+    function renderStats(list){
+      const total = list.length;
+      const completed = list.filter(j=> j.status === 'SUCCEEDED').length;
+      const active = list.filter(j=> j.status === 'RUNNING').length;
+      const totalSeconds = list.reduce((acc,j)=> acc + parseDuration(j.duration), 0);
+
+      document.getElementById('totalJobs').textContent = total;
+      document.getElementById('completedJobs').textContent = completed;
+      document.getElementById('activeJobs').textContent = active;
+      document.getElementById('totalTime').textContent = formatTotal(totalSeconds);
+    }
+
+    // Render table rows (accepts filtered+sorted list)
+    let currentSort = {key:'id', dir: 'asc'};
+    function renderTable(list){
+      const tbody = document.getElementById('jobsTbody');
+      tbody.innerHTML = '';
+      for(const job of list){
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${job.id}</td>
+          <td>${job.name}</td>
+          <td>${job.submitted}</td>
+          <td>${job.duration}</td>
+          <td>${job.stages}</td>
+          <td>${job.tasks}</td>
+          <td><span class="status ${job.status}">${job.status}</span></td>
+        `;
+        tbody.appendChild(tr);
+      }
+    }
+
+    // Render timeline bars
+    function renderTimeline(list){
+      const container = document.getElementById('timeline');
+      container.innerHTML = '';
+      const durations = list.map(j => parseDuration(j.duration));
+      const maxDur = Math.max(...durations, 1);
+      for(const job of list){
+        const row = document.createElement('div');
+        row.className = 'timeline-row';
+
+        const label = document.createElement('div');
+        label.className = 'timeline-label';
+        label.textContent = `Job ${job.id}`;
+
+        const barWrap = document.createElement('div');
+        barWrap.className = 'timeline-bar-wrap';
+
+        const bar = document.createElement('div');
+        bar.className = 'timeline-bar';
+        const frac = parseDuration(job.duration)/maxDur;
+        bar.style.width = Math.max(6, frac*100) + '%'; // minimum width for visibility
+        bar.textContent = `${job.name}  —  ${job.duration}`;
+
+        // status color tint
+        if(job.status === 'FAILED'){
+          bar.style.background = 'linear-gradient(90deg,#ff6b6b,#ef4444)';
+          bar.style.color = '#fff';
+        } else if(job.status === 'RUNNING'){
+          bar.style.background = 'linear-gradient(90deg,#f59e0b,#d97706)';
+          bar.style.color = '#041621';
+        }
+
+        barWrap.appendChild(bar);
+        row.appendChild(label);
+        row.appendChild(barWrap);
+        container.appendChild(row);
+      }
+    }
+
+    // Filtering + sorting helpers
+    function applyFilterAndSort(){
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const status = document.getElementById('statusFilter').value;
+
+      let filtered = jobs.filter(j => {
+        const matchQ = j.name.toLowerCase().includes(q) || (''+j.id).includes(q) || j.status.toLowerCase().includes(q);
+        const matchStatus = status ? j.status === status : true;
+        return matchQ && matchStatus;
+      });
+
+      // sort
+      const key = currentSort.key;
+      const dir = currentSort.dir === 'asc' ? 1 : -1;
+      filtered.sort((a,b)=>{
+        if(key === 'duration') return (parseDuration(a.duration)-parseDuration(b.duration))*dir;
+        if(key === 'stages') return (a.stages - b.stages)*dir;
+        if(key === 'id') return (a.id - b.id)*dir;
+        // fallback string compare
+        return a[key].localeCompare(b[key]) * dir;
+      });
+
+      renderStats(filtered);
+      renderTable(filtered);
+      renderTimeline(filtered);
+    }
+
+    // Setup sorting interaction
+    document.querySelectorAll('#jobsTable th').forEach(th=>{
+      th.addEventListener('click', ()=>{
+        const key = th.getAttribute('data-key');
+        if(currentSort.key === key){
+          currentSort.dir = currentSort.dir === 'asc' ? 'desc' : 'asc';
+        } else {
+          currentSort.key = key; currentSort.dir = 'asc';
+        }
+        // visual indicator (simple)
+        document.querySelectorAll('.sort-indicator').forEach(si=> si.textContent = '↕');
+        th.querySelector('.sort-indicator').textContent = currentSort.dir === 'asc' ? '▲' : '▼';
+
+        applyFilterAndSort();
+      });
+    });
+
+    // Setup search and filter
+    document.getElementById('searchInput').addEventListener('input', ()=> applyFilterAndSort());
+    document.getElementById('statusFilter').addEventListener('change', ()=> applyFilterAndSort());
+
+    // Initial render
+    window.addEventListener('DOMContentLoaded', ()=>{
+      renderStats(jobs);
+      renderTable(jobs);
+      renderTimeline(jobs);
+    });
+
+    // For demo: expose functions to console
+    window.__executionMonitor = {jobs, applyFilterAndSort};
+
+  </script>
+</body>
+</html>

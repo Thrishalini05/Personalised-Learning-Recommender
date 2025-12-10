@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personalized Learning Content Recommender - Get tailored study materials based on your interests and performance">
+    <title>🎓 Personalized Learning Recommender</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Chart.js - Load before other scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    
+    <!-- SheetJS for Excel file parsing -->
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Learning Recommender</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+                <li><a href="#students" class="nav-link">Students</a></li>
+                <li><a href="#analytics" class="nav-link">Analytics</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <button class="btn-primary" id="sparkUIBtn" style="background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%); border: none;">
+                    <i class="fas fa-fire"></i> Spark UI
+                </button>
+                <button class="btn-primary" id="uploadBtn">
+                    <i class="fas fa-upload"></i> Upload Data
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Personalized Learning <span class="gradient-text">Content Recommender</span>
+                </h1>
+                <p class="hero-description">
+                    Harness the power of PySpark and AI to deliver tailored study materials 
+                    based on student performance, interests, and learning preferences.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-large btn-primary" id="getStartedBtn">
+                        <i class="fas fa-rocket"></i> Get Started
+                    </button>
+                </div>
+                <div class="hero-stats" id="heroStats" style="display: none;">
+                    <div class="stat-item">
+                        <div class="stat-number" id="totalStudents">0</div>
+                        <div class="stat-label">Students Analyzed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="totalRecommendations">0</div>
+                        <div class="stat-label">Recommendations Made</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="avgScore">0</div>
+                        <div class="stat-label">Avg Performance</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card card-1">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Real-time Analytics</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-brain"></i>
+                    <span>AI-Powered</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-users"></i>
+                    <span>Student-Centric</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard-section" style="display: none;">
+        <div class="container">
+            <h2 class="section-title">Performance Dashboard</h2>
+            
+            <!-- KPI Cards -->
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-icon blue">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <div class="kpi-value" id="kpiStudents">0</div>
+                        <div class="kpi-label">Total Students</div>
+                        <div class="kpi-change positive">+12% this month</div>
+                    </div>
+                </div>
+                
+                <div class="kpi-card">
+                    <div class="kpi-icon green">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <div class="kpi-value" id="kpiAvgScore">0</div>
+                        <div class="kpi-label">Average Score</div>
+                        <div class="kpi-change positive">+5.2 points</div>
+                    </div>
+                </div>
+                
+                <div class="kpi-card">
+                    <div class="kpi-icon purple">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <div class="kpi-value" id="kpiSubjects">0</div>
+                        <div class="kpi-label">Subjects Analyzed</div>
+                        <div class="kpi-change neutral">No change</div>
+                    </div>
+                </div>
+                
+                <div class="kpi-card">
+                    <div class="kpi-icon orange">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <div class="kpi-value" id="kpiTopPerformers">0</div>
+                        <div class="kpi-label">Top Performers</div>
+                        <div class="kpi-change positive">+8 students</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts -->
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Score Distribution</h3>
+                    </div>
+                    <canvas id="scoreDistChart"></canvas>
+                </div>
+                
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Interest Area Performance</h3>
+                    </div>
+                    <canvas id="interestChart"></canvas>
+                </div>
+                
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Preferred Learning Formats</h3>
+                    </div>
+                    <canvas id="formatChart"></canvas>
+                </div>
+                
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Subject Performance</h3>
+                    </div>
+                    <canvas id="subjectChart"></canvas>
+                </div>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div style="text-align: center; margin-top: 2rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <button class="btn-large btn-primary" id="printDashboardBtn" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <i class="fas fa-print"></i> Print Dashboard
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Students Section -->
+    <section id="students" class="students-section" style="display: none;">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Student Recommendations</h2>
+                    <p class="section-subtitle">Personalized content for each learner</p>
+                </div>
+                <div class="section-actions">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="studentSearch" placeholder="Search students...">
+                    </div>
+                    <select class="filter-select" id="interestFilter">
+                        <option value="">All Interests</option>
+                        <option value="data science">Data Science</option>
+                        <option value="machine learning">Machine Learning</option>
+                        <option value="web development">Web Development</option>
+                        <option value="mobile development">Mobile Development</option>
+                    </select>
+                    <button class="btn-icon" id="refreshBtn">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="students-grid" id="studentsGrid">
+                <!-- Student cards will be dynamically inserted here -->
+            </div>
+
+            <div class="pagination">
+                <button class="page-btn" id="prevPage">
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="page-numbers" id="pageNumbers"></div>
+                <button class="page-btn" id="nextPage">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analytics Section -->
+    <section id="analytics" class="analytics-section" style="display: none;">
+        <div class="container">
+            <h2 class="section-title">Deep Analytics</h2>
+            
+            <div class="analytics-tabs">
+                <button class="tab-btn active" data-tab="performance">
+                    <i class="fas fa-chart-bar"></i> Performance
+                </button>
+                <button class="tab-btn" data-tab="trends">
+                    <i class="fas fa-chart-line"></i> Trends
+                </button>
+                <button class="tab-btn" data-tab="insights">
+                    <i class="fas fa-lightbulb"></i> Insights
+                </button>
+            </div>
+
+            <div class="tab-content active" id="performance-tab">
+                <div class="analytics-grid">
+                    <div class="analytics-card">
+                        <h3>Performance by Interest Area</h3>
+                        <div class="table-responsive">
+                            <table class="data-table" id="performanceTable">
+                                <thead>
+                                    <tr>
+                                        <th>Interest Area</th>
+                                        <th>Avg Score</th>
+                                        <th>Students</th>
+                                        <th>Trend</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Data will be inserted here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="trends-tab">
+                <div class="analytics-grid">
+                    <div class="analytics-card" style="grid-column: 1 / -1;">
+                        <h3>Performance Trends Over Time</h3>
+                        <canvas id="trendChart"></canvas>
+                    </div>
+                    <div class="analytics-card">
+                        <h3>Monthly Progress</h3>
+                        <div class="table-responsive">
+                            <table class="data-table" id="monthlyTrendTable">
+                                <thead>
+                                    <tr>
+                                        <th>Month</th>
+                                        <th>Avg Score</th>
+                                        <th>Change</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Data will be inserted here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="analytics-card">
+                        <h3>Subject Trends</h3>
+                        <canvas id="subjectTrendChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="insights-tab">
+                <div class="insights-grid">
+                    <div class="insight-card">
+                        <i class="fas fa-brain"></i>
+                        <h4>Top Insight</h4>
+                        <p>Data Science students show 15% higher performance compared to other areas.</p>
+                    </div>
+                    <div class="insight-card">
+                        <i class="fas fa-video"></i>
+                        <h4>Format Preference</h4>
+                        <p>Video content is preferred by 45% of students, followed by PDFs at 30%.</p>
+                    </div>
+                    <div class="insight-card">
+                        <i class="fas fa-users"></i>
+                        <h4>Engagement</h4>
+                        <p>Students with personalized recommendations show 25% better engagement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload New Dataset Section -->
+    <section id="upload-section" style="padding: 2rem 0; display: none;">
+        <div class="container">
+            <div style="text-align: center;">
+                <button class="btn-large btn-primary" id="uploadNewDataBtn" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); font-size: 1.1rem; padding: 1rem 2.5rem;">
+                    <i class="fas fa-upload"></i> Upload New Dataset
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 3rem;">About This Project</h2>
+            
+            <div class="about-content" style="max-width: 1100px; margin: 0 auto;">
+                <!-- Project Description -->
+                <div style="text-align: center; margin-bottom: 4rem;">
+                    <p style="font-size: 1.2rem; line-height: 1.8; color: #555; max-width: 800px; margin: 0 auto;">
+                        The Personalized Learning Content Recommender is a sophisticated system built with <strong style="color: #667eea;">PySpark</strong> that analyzes student performance data and delivers customized study material recommendations.
+                    </p>
+                </div>
+
+                <!-- Technology Stack -->
+                <div style="margin-bottom: 4rem;">
+                    <h3 style="text-align: center; font-size: 1.8rem; margin-bottom: 2rem; color: #333;">
+                        <i class="fas fa-code" style="color: #667eea; margin-right: 0.5rem;"></i>
+                        Technology Stack
+                    </h3>
+                    <div class="tech-badges" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+                        <span class="tech-badge" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3); transition: transform 0.3s;">
+                            <i class="fab fa-python"></i> Python
+                        </span>
+                        <span class="tech-badge" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3); transition: transform 0.3s;">
+                            <i class="fas fa-database"></i> PySpark
+                        </span>
+                        <span class="tech-badge" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3); transition: transform 0.3s;">
+                            <i class="fas fa-chart-bar"></i> Pandas
+                        </span>
+                        <span class="tech-badge" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3); transition: transform 0.3s;">
+                            <i class="fas fa-chart-pie"></i> Plotly
+                        </span>
+                        <span class="tech-badge" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3); transition: transform 0.3s;">
+                            <i class="fab fa-html5"></i> HTML5
+                        </span>
+                        <span class="tech-badge" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3); transition: transform 0.3s;">
+                            <i class="fab fa-css3-alt"></i> CSS3
+                        </span>
+                        <span class="tech-badge" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3); transition: transform 0.3s;">
+                            <i class="fab fa-js"></i> JavaScript
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-graduation-cap"></i> Learning Recommender</h4>
+                    <p>Empowering personalized education through data-driven insights.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#dashboard">Dashboard</a></li>
+                        <li><a href="#students">Students</a></li>
+                        <li><a href="#analytics">Analytics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">GitHub Repo</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> support@learningrec.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> San Francisco, CA</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Personalized Learning Recommender. Built with ❤️ using PySpark & Modern Web Tech.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Upload Modal -->
+    <div id="uploadModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2><i class="fas fa-upload"></i> Upload Student Data</h2>
+            <div class="upload-area" id="uploadArea">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <p>Drag & drop your Excel file here or click to browse</p>
+                <input type="file" id="fileInput" accept=".xlsx,.xls" hidden>
+                <button class="btn-primary" id="browseBtn">Browse Files</button>
+            </div>
+            <div class="upload-info">
+                <p><strong>✨ Real-time Processing:</strong> Your data is parsed directly in the browser!</p>
+                <p><strong>📊 Supported formats:</strong> Excel (.xlsx, .xls)</p>
+                <p><strong>📋 Try it:</strong> Upload <code>output/personalized_learning_recommendations.xlsx</code></p>
+                <p style="font-size: 0.9em; color: #666; margin-top: 10px;">
+                    <strong>Tip:</strong> File should have columns like student_id, name, interest_area, avg_score, preferred_format
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Analytics Confirmation Modal -->
+    <div id="analyticsModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 500px; text-align: center;">
+            <h2 style="color: #10b981;"><i class="fas fa-check-circle"></i> Data Uploaded Successfully!</h2>
+            <p style="font-size: 1.1em; margin: 20px 0;">📊 Would you like to proceed with analytics and view the dashboard?</p>
+            <div style="display: flex; gap: 15px; justify-content: center; margin-top: 30px;">
+                <button class="btn-large" id="proceedAnalyticsBtn" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; border: none;">
+                    <i class="fas fa-chart-line"></i> Process Analytics
+                </button>
+                <button class="btn-large" id="cancelAnalyticsBtn" style="background: #6b7280; color: white; border: none;">
+                    <i class="fas fa-times"></i> Cancel
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loader">
+            <div class="spinner"></div>
+            <p>Parsing Excel data...</p>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/students.js"></script>
+</body>
+</html>

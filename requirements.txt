@@ -1,0 +1,15 @@
+# Core Data Processing
+pyspark==3.5.0
+pandas==2.1.4
+openpyxl==3.1.2
+
+# Visualization Libraries
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Web Dashboard (Optional)
+streamlit==1.29.0
+
+# Utilities
+numpy==1.26.2

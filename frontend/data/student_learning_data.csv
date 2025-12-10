@@ -1,0 +1,466 @@
+student_id,name,subject,score,interest_area,preferred_format
+STU0001,Liam Moore,Chemistry,87.0,mobile development,pdf
+STU0001,Liam Moore,English,45.0,mobile development,pdf
+STU0001,Liam Moore,Mathematics,41.0,mobile development,pdf
+STU0002,Scarlett Johnson,English,66.0,general studies,pdf
+STU0002,Scarlett Johnson,History,57.0,general studies,pdf
+STU0002,Scarlett Johnson,Mathematics,88.0,general studies,pdf
+STU0002,Scarlett Johnson,Machine Learning,61.0,general studies,pdf
+STU0003,Zoey Perez,Machine Learning,61.0,machine learning,video
+STU0003,Zoey Perez,History,56.0,machine learning,video
+STU0003,Zoey Perez,Statistics,74.0,MACHINE LEARNING,video
+STU0003,Zoey Perez,Machine Learning,63.0,machine learning,video
+STU0004,Chloe Gonzalez,Biology,89.0,machine learning,video
+STU0004,Chloe Gonzalez,Physics,94.0,machine learning,video
+STU0004,Chloe Gonzalez,Physics,64.0,machine learning,video
+STU0004,Chloe Gonzalez,Data Science,65.0,machine learning,video
+STU0004,Chloe Gonzalez,Computer Science,100.0,machine learning,video
+STU0005,Grace Thomas,Machine Learning,57.0,web development,interactive
+STU0005,Grace Thomas,English,54.0,web development,interactive
+STU0005,Grace Thomas,Mathematics,54.0,web development,interactive
+STU0005,Grace Thomas,Data Science,65.0,web development,interactive
+STU0006,Chloe Lee,Machine Learning,96.0,mobile development,interactive
+STU0006,Chloe Lee,Statistics,49.0,mobile development,interactive
+STU0006,Chloe Lee,Biology,87.0,mobile development,interactive
+STU0006,Chloe Lee,Computer Science,87.0,mobile development,interactive
+STU0007,Daniel Anderson,Statistics,45.0,web development,ebook
+STU0007,Daniel Anderson,Physics,49.0,web development,ebook
+STU0007,Daniel Anderson,Machine Learning,78.0,web development,ebook
+STU0007,Daniel Anderson,Machine Learning,78.0,web development,ebook
+STU0007,Daniel Anderson,English,56.0,web development,ebook
+STU0007,Daniel Anderson,Mathematics,83.0,web development,ebook
+STU0008,Grayson Perez,Machine Learning,,machine learning,article
+STU0008,Grayson Perez,Computer Science,84.0,machine learning,article
+STU0008,Grayson Perez,Physics,95.0,machine learning,article
+STU0008,Grayson Perez,English,78.0,MACHINE LEARNING,article
+STU0008,Grayson Perez,Data Science,100.0,machine learning,article
+STU0009,Victoria Lee,Physics,99.0,data analytics,video
+STU0009,Victoria Lee,Computer Science,55.0,data analytics,video
+STU0009,Victoria Lee,History,100.0,data analytics,video
+STU0010,Ava Rodriguez,English,50.0,web development,interactive
+STU0010,Ava Rodriguez,History,67.0,web development,interactive
+STU0010,Ava Rodriguez,English,88.0,web development,interactive
+STU0010,Ava Rodriguez,Biology,85.0,web development,interactive
+STU0010,Ava Rodriguez,Data Science,68.0,web development,interactive
+STU0010,Ava Rodriguez,Statistics,47.0,web development,interactive
+STU0011,Michael Johnson,History,,general studies,pdf
+STU0011,Michael Johnson,Mathematics,54.0,general studies,pdf
+STU0011,Michael Johnson,Mathematics,95.0,general studies,pdf
+STU0012,Henry Young,Chemistry,86.0,mobile development,ebook
+STU0012,Henry Young,History,76.0,mobile development,ebook
+STU0012,Henry Young,Statistics,91.0,mobile development,ebook
+STU0012,Henry Young,Physics,46.0,mobile development,ebook
+STU0013,Jackson Clark,Physics,43.0,data analytics,video
+STU0013,Jackson Clark,Data Science,91.0,data analytics,video
+STU0013,Jackson Clark,Biology,52.0,data analytics,video
+STU0013,Jackson Clark,Statistics,48.0,data analytics,video
+STU0013,Jackson Clark,Computer Science,69.0,DATA ANALYTICS,video
+STU0014,Avery Miller,Mathematics,58.0,data science,ebook
+STU0014,Avery Miller,Statistics,83.0,data science,ebook
+STU0014,Avery Miller,Mathematics,,data science,ebook
+STU0015,Harper Robinson,English,82.0,cybersecurity,interactive
+STU0015,Harper Robinson,Chemistry,52.0,cybersecurity,interactive
+STU0015,Harper Robinson,Mathematics,77.0,cybersecurity,interactive
+STU0015,Harper Robinson,Mathematics,87.0,cybersecurity,interactive
+STU0015,Harper Robinson,Mathematics,77.0,cybersecurity,interactive
+STU0015,Harper Robinson,English,50.0,cybersecurity,interactive
+STU0016,James Jones,Machine Learning,66.0,machine learning,pdf
+STU0016,James Jones,History,42.0,machine learning,pdf
+STU0016,James Jones,Machine Learning,100.0,machine learning,pdf
+STU0017,Harper Wilson,Computer Science,65.0,cloud computing,pdf
+STU0017,Harper Wilson,Computer Science,69.0,cloud computing,pdf
+STU0017,Harper Wilson,Physics,40.0,CLOUD COMPUTING,pdf
+STU0017,Harper Wilson,History,46.0,cloud computing,pdf
+STU0017,Harper Wilson,Biology,72.0,cloud computing,pdf
+STU0018,Ava Thomas,Chemistry,68.0,CLOUD COMPUTING,article
+STU0018,Ava Thomas,Computer Science,79.0,cloud computing,article
+STU0018,Ava Thomas,English,40.0,CLOUD COMPUTING,article
+STU0018,Ava Thomas,English,59.0,cloud computing,article
+STU0018,Ava Thomas,Physics,100.0,CLOUD COMPUTING,article
+STU0019,Mason Miller,Computer Science,58.0,general studies,pdf
+STU0019,Mason Miller,Data Science,53.0,GENERAL STUDIES,pdf
+STU0019,Mason Miller,Computer Science,72.0,general studies,pdf
+STU0019,Mason Miller,Mathematics,45.0,general studies,pdf
+STU0019,Mason Miller,Computer Science,,general studies,pdf
+STU0020,Riley Taylor,English,85.0,web development,interactive
+STU0020,Riley Taylor,Mathematics,47.0,web development,interactive
+STU0020,Riley Taylor,Chemistry,,web development,interactive
+STU0020,Riley Taylor,Data Science,77.0,web development,interactive
+STU0021,Isabella Williams,Mathematics,97.0,cybersecurity,article
+STU0021,Isabella Williams,Biology,82.0,cybersecurity,article
+STU0021,Isabella Williams,English,96.0,cybersecurity,article
+STU0021,Isabella Williams,History,87.0,cybersecurity,article
+STU0021,Isabella Williams,Biology,95.0,cybersecurity,article
+STU0021,Isabella Williams,Chemistry,96.0,cybersecurity,article
+STU0022,Dylan Perez,Computer Science,50.0,artificial intelligence,pdf
+STU0022,Dylan Perez,Physics,64.0,artificial intelligence,pdf
+STU0022,Dylan Perez,Statistics,54.0,artificial intelligence,pdf
+STU0022,Dylan Perez,Statistics,62.0,artificial intelligence,pdf
+STU0023,Amelia Johnson,Data Science,57.0,mobile development,interactive
+STU0023,Amelia Johnson,Computer Science,62.0,mobile development,interactive
+STU0023,Amelia Johnson,Machine Learning,83.0,mobile development,interactive
+STU0023,Amelia Johnson,English,61.0,mobile development,interactive
+STU0024,Harper Lopez,Physics,78.0,cybersecurity,video
+STU0024,Harper Lopez,Data Science,67.0,cybersecurity,video
+STU0024,Harper Lopez,English,47.0,cybersecurity,video
+STU0025,Harper Williams,English,99.0,artificial intelligence,video
+STU0025,Harper Williams,Biology,63.0,artificial intelligence,video
+STU0025,Harper Williams,Data Science,79.0,artificial intelligence,video
+STU0025,Harper Williams,Physics,86.0,artificial intelligence,video
+STU0026,Aria Clark,Computer Science,75.0,cloud computing,interactive
+STU0026,Aria Clark,Machine Learning,82.0,cloud computing,interactive
+STU0026,Aria Clark,Chemistry,79.0,cloud computing,interactive
+STU0026,Aria Clark,Machine Learning,75.0,cloud computing,interactive
+STU0026,Aria Clark,Computer Science,58.0,cloud computing,interactive
+STU0027,David Lewis,English,70.0,data analytics,pdf
+STU0027,David Lewis,Chemistry,82.0,data analytics,pdf
+STU0027,David Lewis,English,82.0,data analytics,pdf
+STU0027,David Lewis,Data Science,45.0,data analytics,pdf
+STU0027,David Lewis,Biology,83.0,data analytics,pdf
+STU0028,William Johnson,Statistics,90.0,data science,pdf
+STU0028,William Johnson,History,52.0,data science,pdf
+STU0028,William Johnson,Machine Learning,71.0,data science,pdf
+STU0028,William Johnson,Chemistry,81.0,data science,pdf
+STU0029,Grayson Ramirez,English,69.0,mobile development,pdf
+STU0029,Grayson Ramirez,Biology,98.0,mobile development,pdf
+STU0029,Grayson Ramirez,Statistics,48.0,mobile development,pdf
+STU0030,Zoey Lewis,English,68.0,general studies,interactive
+STU0030,Zoey Lewis,Statistics,68.0,general studies,interactive
+STU0030,Zoey Lewis,Biology,93.0,general studies,interactive
+STU0030,Zoey Lewis,English,71.0,general studies,interactive
+STU0030,Zoey Lewis,Computer Science,68.0,general studies,interactive
+STU0031,Lucas Moore,English,45.0,cloud computing,article
+STU0031,Lucas Moore,Biology,64.0,cloud computing,article
+STU0031,Lucas Moore,Biology,44.0,cloud computing,article
+STU0031,Lucas Moore,Data Science,74.0,cloud computing,article
+STU0031,Lucas Moore,Mathematics,53.0,cloud computing,article
+STU0032,Grayson Johnson,Mathematics,100.0,artificial intelligence,interactive
+STU0032,Grayson Johnson,Machine Learning,94.0,artificial intelligence,interactive
+STU0032,Grayson Johnson,Machine Learning,74.0,artificial intelligence,interactive
+STU0032,Grayson Johnson,English,91.0,artificial intelligence,interactive
+STU0032,Grayson Johnson,Biology,71.0,artificial intelligence,interactive
+STU0032,Grayson Johnson,Machine Learning,,artificial intelligence,interactive
+STU0033,Aria Sanchez,Chemistry,79.0,web development,interactive
+STU0033,Aria Sanchez,Machine Learning,77.0,web development,interactive
+STU0033,Aria Sanchez,Mathematics,45.0,web development,interactive
+STU0033,Aria Sanchez,Chemistry,95.0,web development,interactive
+STU0033,Aria Sanchez,Mathematics,56.0,web development,interactive
+STU0034,David Lee,Computer Science,88.0,cloud computing,interactive
+STU0034,David Lee,Machine Learning,56.0,cloud computing,interactive
+STU0034,David Lee,Statistics,41.0,cloud computing,interactive
+STU0034,David Lee,Mathematics,100.0,cloud computing,interactive
+STU0035,Grayson Williams,Biology,,data science,pdf
+STU0035,Grayson Williams,Chemistry,55.0,data science,pdf
+STU0035,Grayson Williams,Physics,76.0,data science,pdf
+STU0036,Lily Taylor,History,78.0,cloud computing,pdf
+STU0036,Lily Taylor,Physics,89.0,cloud computing,pdf
+STU0036,Lily Taylor,Computer Science,46.0,cloud computing,pdf
+STU0036,Lily Taylor,Computer Science,76.0,cloud computing,pdf
+STU0036,Lily Taylor,Machine Learning,65.0,cloud computing,pdf
+STU0036,Lily Taylor,Biology,44.0,cloud computing,pdf
+STU0037,Sophia Martin,Mathematics,62.0,machine learning,ebook
+STU0037,Sophia Martin,Data Science,62.0,machine learning,ebook
+STU0037,Sophia Martin,Mathematics,94.0,machine learning,ebook
+STU0037,Sophia Martin,Statistics,46.0,machine learning,ebook
+STU0038,Riley Robinson,Chemistry,86.0,web development,interactive
+STU0038,Riley Robinson,Computer Science,92.0,web development,interactive
+STU0038,Riley Robinson,Statistics,67.0,web development,interactive
+STU0038,Riley Robinson,History,57.0,web development,interactive
+STU0038,Riley Robinson,Biology,93.0,web development,interactive
+STU0039,Avery Thomas,History,82.0,data analytics,ebook
+STU0039,Avery Thomas,Mathematics,71.0,data analytics,ebook
+STU0039,Avery Thomas,Chemistry,71.0,data analytics,ebook
+STU0039,Avery Thomas,Computer Science,61.0,data analytics,ebook
+STU0039,Avery Thomas,History,84.0,data analytics,ebook
+STU0040,Carter Gonzalez,Machine Learning,89.0,machine learning,pdf
+STU0040,Carter Gonzalez,Statistics,81.0,machine learning,pdf
+STU0040,Carter Gonzalez,Statistics,,MACHINE LEARNING,pdf
+STU0041,Amelia Sanchez,History,63.0,mobile development,article
+STU0041,Amelia Sanchez,English,62.0,mobile development,article
+STU0041,Amelia Sanchez,English,61.0,mobile development,article
+STU0041,Amelia Sanchez,Statistics,57.0,mobile development,article
+STU0041,Amelia Sanchez,Biology,47.0,mobile development,article
+STU0042,Mason Lopez,Statistics,57.0,mobile development,pdf
+STU0042,Mason Lopez,English,78.0,mobile development,pdf
+STU0042,Mason Lopez,Physics,93.0,mobile development,pdf
+STU0042,Mason Lopez,Biology,63.0,mobile development,pdf
+STU0042,Mason Lopez,Mathematics,85.0,mobile development,pdf
+STU0043,Olivia Brown,Chemistry,80.0,general studies,article
+STU0043,Olivia Brown,Statistics,46.0,general studies,article
+STU0043,Olivia Brown,History,58.0,general studies,article
+STU0043,Olivia Brown,Statistics,61.0,general studies,article
+STU0043,Olivia Brown,Mathematics,56.0,general studies,article
+STU0044,Mason Jones,Physics,76.0,artificial intelligence,interactive
+STU0044,Mason Jones,Mathematics,49.0,artificial intelligence,interactive
+STU0044,Mason Jones,History,100.0,artificial intelligence,interactive
+STU0044,Mason Jones,Biology,47.0,artificial intelligence,interactive
+STU0044,Mason Jones,Machine Learning,78.0,artificial intelligence,interactive
+STU0044,Mason Jones,History,54.0,artificial intelligence,interactive
+STU0045,Avery Lewis,Machine Learning,59.0,cybersecurity,ebook
+STU0045,Avery Lewis,Mathematics,79.0,cybersecurity,ebook
+STU0045,Avery Lewis,Physics,100.0,cybersecurity,ebook
+STU0045,Avery Lewis,Biology,56.0,cybersecurity,ebook
+STU0045,Avery Lewis,Chemistry,55.0,cybersecurity,ebook
+STU0045,Avery Lewis,Physics,,cybersecurity,ebook
+STU0046,Lily Walker,Biology,58.0,CYBERSECURITY,video
+STU0046,Lily Walker,Statistics,44.0,cybersecurity,video
+STU0046,Lily Walker,Computer Science,90.0,cybersecurity,video
+STU0046,Lily Walker,History,82.0,cybersecurity,video
+STU0046,Lily Walker,Biology,67.0,cybersecurity,video
+STU0046,Lily Walker,Biology,81.0,cybersecurity,video
+STU0047,William Jones,Computer Science,78.0,data science,pdf
+STU0047,William Jones,History,98.0,data science,pdf
+STU0047,William Jones,Physics,69.0,data science,pdf
+STU0047,William Jones,Machine Learning,100.0,data science,pdf
+STU0047,William Jones,English,71.0,data science,pdf
+STU0048,Jackson Lee,Physics,54.0,cybersecurity,video
+STU0048,Jackson Lee,History,77.0,cybersecurity,video
+STU0048,Jackson Lee,Computer Science,,cybersecurity,video
+STU0049,Ella King,Chemistry,77.0,data analytics,article
+STU0049,Ella King,Statistics,45.0,data analytics,article
+STU0049,Ella King,Machine Learning,61.0,data analytics,article
+STU0049,Ella King,Physics,94.0,data analytics,article
+STU0050,Lily Young,English,42.0,cybersecurity,interactive
+STU0050,Lily Young,Data Science,56.0,cybersecurity,interactive
+STU0050,Lily Young,Machine Learning,95.0,cybersecurity,interactive
+STU0050,Lily Young,Mathematics,82.0,cybersecurity,interactive
+STU0050,Lily Young,Statistics,66.0,CYBERSECURITY,interactive
+STU0050,Lily Young,English,63.0,cybersecurity,interactive
+STU0051,Riley Lewis,Computer Science,75.0,data science,pdf
+STU0051,Riley Lewis,Computer Science,68.0,data science,pdf
+STU0051,Riley Lewis,Statistics,57.0,data science,pdf
+STU0051,Riley Lewis,History,91.0,data science,pdf
+STU0051,Riley Lewis,Chemistry,59.0,data science,pdf
+STU0051,Riley Lewis,English,66.0,data science,pdf
+STU0052,David Davis,Computer Science,81.0,web development,interactive
+STU0052,David Davis,Statistics,70.0,web development,interactive
+STU0052,David Davis,English,49.0,web development,interactive
+STU0053,Ava Moore,English,57.0,artificial intelligence,article
+STU0053,Ava Moore,Computer Science,86.0,ARTIFICIAL INTELLIGENCE,article
+STU0053,Ava Moore,History,77.0,artificial intelligence,article
+STU0053,Ava Moore,Statistics,95.0,artificial intelligence,article
+STU0054,Emily Perez,Machine Learning,69.0,general studies,ebook
+STU0054,Emily Perez,Biology,84.0,general studies,ebook
+STU0054,Emily Perez,Machine Learning,54.0,general studies,ebook
+STU0054,Emily Perez,Machine Learning,42.0,general studies,ebook
+STU0054,Emily Perez,Statistics,85.0,general studies,ebook
+STU0054,Emily Perez,Machine Learning,64.0,general studies,ebook
+STU0055,Joseph Williams,History,61.0,web development,ebook
+STU0055,Joseph Williams,Statistics,46.0,web development,ebook
+STU0055,Joseph Williams,Statistics,40.0,web development,ebook
+STU0055,Joseph Williams,Machine Learning,95.0,web development,ebook
+STU0056,Ava Walker,History,84.0,cybersecurity,article
+STU0056,Ava Walker,Physics,94.0,cybersecurity,article
+STU0056,Ava Walker,English,64.0,cybersecurity,article
+STU0056,Ava Walker,Statistics,95.0,cybersecurity,article
+STU0057,Lucas Jackson,Machine Learning,46.0,mobile development,video
+STU0057,Lucas Jackson,Physics,68.0,mobile development,video
+STU0057,Lucas Jackson,Computer Science,,mobile development,video
+STU0058,Noah Jackson,Machine Learning,49.0,cloud computing,article
+STU0058,Noah Jackson,Machine Learning,76.0,cloud computing,article
+STU0058,Noah Jackson,Chemistry,50.0,cloud computing,article
+STU0058,Noah Jackson,History,95.0,cloud computing,article
+STU0058,Noah Jackson,Biology,71.0,cloud computing,article
+STU0059,Amelia Robinson,Computer Science,,cybersecurity,interactive
+STU0059,Amelia Robinson,Statistics,97.0,cybersecurity,interactive
+STU0059,Amelia Robinson,English,50.0,cybersecurity,interactive
+STU0059,Amelia Robinson,Data Science,77.0,cybersecurity,interactive
+STU0060,Lily Taylor,Biology,64.0,data analytics,article
+STU0060,Lily Taylor,Physics,55.0,data analytics,article
+STU0060,Lily Taylor,Data Science,76.0,data analytics,article
+STU0060,Lily Taylor,Computer Science,41.0,data analytics,article
+STU0060,Lily Taylor,Machine Learning,,data analytics,article
+STU0060,Lily Taylor,Mathematics,98.0,data analytics,article
+STU0061,Evelyn Anderson,Biology,79.0,cloud computing,pdf
+STU0061,Evelyn Anderson,Chemistry,80.0,cloud computing,pdf
+STU0061,Evelyn Anderson,Mathematics,59.0,cloud computing,pdf
+STU0061,Evelyn Anderson,Mathematics,77.0,cloud computing,pdf
+STU0061,Evelyn Anderson,Chemistry,45.0,cloud computing,pdf
+STU0061,Evelyn Anderson,Data Science,87.0,cloud computing,pdf
+STU0062,Isabella White,Computer Science,93.0,general studies,ebook
+STU0062,Isabella White,Statistics,91.0,general studies,ebook
+STU0062,Isabella White,Data Science,91.0,general studies,ebook
+STU0062,Isabella White,Physics,49.0,general studies,ebook
+STU0063,Luke Sanchez,Physics,90.0,general studies,article
+STU0063,Luke Sanchez,Computer Science,74.0,general studies,article
+STU0063,Luke Sanchez,Data Science,83.0,general studies,article
+STU0063,Luke Sanchez,Computer Science,77.0,general studies,article
+STU0064,Sophia Anderson,History,96.0,data analytics,video
+STU0064,Sophia Anderson,Data Science,98.0,data analytics,video
+STU0064,Sophia Anderson,Physics,80.0,data analytics,video
+STU0064,Sophia Anderson,Computer Science,81.0,data analytics,video
+STU0064,Sophia Anderson,Chemistry,42.0,data analytics,video
+STU0065,Joseph Davis,English,48.0,machine learning,pdf
+STU0065,Joseph Davis,Data Science,100.0,machine learning,pdf
+STU0065,Joseph Davis,Chemistry,96.0,machine learning,pdf
+STU0065,Joseph Davis,Physics,93.0,machine learning,pdf
+STU0065,Joseph Davis,Machine Learning,,machine learning,pdf
+STU0066,Benjamin Lewis,Data Science,46.0,data analytics,pdf
+STU0066,Benjamin Lewis,Data Science,74.0,DATA ANALYTICS,pdf
+STU0066,Benjamin Lewis,Data Science,43.0,data analytics,pdf
+STU0066,Benjamin Lewis,Biology,47.0,data analytics,pdf
+STU0066,Benjamin Lewis,Statistics,45.0,data analytics,pdf
+STU0067,Noah Perez,History,53.0,mobile development,pdf
+STU0067,Noah Perez,English,53.0,mobile development,pdf
+STU0067,Noah Perez,Biology,61.0,mobile development,pdf
+STU0068,Henry Martinez,Computer Science,98.0,web development,ebook
+STU0068,Henry Martinez,Mathematics,,web development,ebook
+STU0068,Henry Martinez,Biology,77.0,web development,ebook
+STU0069,Harper Brown,English,47.0,web development,interactive
+STU0069,Harper Brown,Statistics,68.0,web development,interactive
+STU0069,Harper Brown,English,77.0,web development,interactive
+STU0069,Harper Brown,English,54.0,WEB DEVELOPMENT,interactive
+STU0070,Aubrey King,Mathematics,43.0,cybersecurity,interactive
+STU0070,Aubrey King,Machine Learning,67.0,cybersecurity,interactive
+STU0070,Aubrey King,Statistics,85.0,cybersecurity,interactive
+STU0071,Ethan Lee,Chemistry,57.0,web development,video
+STU0071,Ethan Lee,History,75.0,web development,video
+STU0071,Ethan Lee,Machine Learning,78.0,web development,video
+STU0072,Scarlett Ramirez,English,86.0,machine learning,video
+STU0072,Scarlett Ramirez,Machine Learning,81.0,machine learning,video
+STU0072,Scarlett Ramirez,Statistics,65.0,machine learning,video
+STU0072,Scarlett Ramirez,Physics,60.0,machine learning,video
+STU0072,Scarlett Ramirez,Computer Science,75.0,machine learning,video
+STU0072,Scarlett Ramirez,Statistics,44.0,machine learning,video
+STU0073,Ethan Ramirez,Chemistry,75.0,MACHINE LEARNING,article
+STU0073,Ethan Ramirez,English,75.0,machine learning,article
+STU0073,Ethan Ramirez,Physics,66.0,machine learning,article
+STU0074,Aubrey Brown,Computer Science,62.0,cybersecurity,ebook
+STU0074,Aubrey Brown,English,53.0,cybersecurity,ebook
+STU0074,Aubrey Brown,Statistics,54.0,cybersecurity,ebook
+STU0074,Aubrey Brown,Data Science,94.0,cybersecurity,ebook
+STU0074,Aubrey Brown,Physics,88.0,cybersecurity,ebook
+STU0074,Aubrey Brown,Biology,91.0,cybersecurity,ebook
+STU0075,Victoria Moore,Computer Science,84.0,data science,pdf
+STU0075,Victoria Moore,Data Science,72.0,data science,pdf
+STU0075,Victoria Moore,Chemistry,76.0,data science,pdf
+STU0076,William Johnson,Biology,64.0,machine learning,ebook
+STU0076,William Johnson,Data Science,65.0,machine learning,ebook
+STU0076,William Johnson,Data Science,100.0,machine learning,ebook
+STU0077,William Hernandez,Computer Science,68.0,data science,video
+STU0077,William Hernandez,Statistics,95.0,data science,video
+STU0077,William Hernandez,Biology,88.0,data science,video
+STU0078,Jackson Davis,Statistics,73.0,cybersecurity,ebook
+STU0078,Jackson Davis,Mathematics,54.0,cybersecurity,ebook
+STU0078,Jackson Davis,History,,cybersecurity,ebook
+STU0078,Jackson Davis,Computer Science,100.0,cybersecurity,ebook
+STU0078,Jackson Davis,Chemistry,88.0,cybersecurity,ebook
+STU0079,Mason Smith,Chemistry,48.0,DATA ANALYTICS,interactive
+STU0079,Mason Smith,Biology,72.0,data analytics,interactive
+STU0079,Mason Smith,Data Science,44.0,data analytics,interactive
+STU0079,Mason Smith,Mathematics,,data analytics,interactive
+STU0079,Mason Smith,Physics,95.0,data analytics,interactive
+STU0080,Chloe Sanchez,Physics,,artificial intelligence,article
+STU0080,Chloe Sanchez,Data Science,50.0,artificial intelligence,article
+STU0080,Chloe Sanchez,History,69.0,artificial intelligence,article
+STU0080,Chloe Sanchez,Data Science,45.0,artificial intelligence,article
+STU0080,Chloe Sanchez,Physics,55.0,artificial intelligence,article
+STU0080,Chloe Sanchez,Machine Learning,73.0,artificial intelligence,article
+STU0081,Dylan Perez,Chemistry,44.0,mobile development,article
+STU0081,Dylan Perez,Physics,73.0,mobile development,article
+STU0081,Dylan Perez,Data Science,62.0,mobile development,article
+STU0081,Dylan Perez,Chemistry,55.0,mobile development,article
+STU0081,Dylan Perez,Computer Science,52.0,mobile development,article
+STU0082,Zoey Jones,Statistics,88.0,web development,interactive
+STU0082,Zoey Jones,History,68.0,web development,interactive
+STU0082,Zoey Jones,History,81.0,web development,interactive
+STU0082,Zoey Jones,History,60.0,web development,interactive
+STU0083,William Lewis,Statistics,80.0,machine learning,interactive
+STU0083,William Lewis,Computer Science,87.0,machine learning,interactive
+STU0083,William Lewis,Physics,59.0,machine learning,interactive
+STU0083,William Lewis,Mathematics,43.0,machine learning,interactive
+STU0083,William Lewis,Computer Science,64.0,machine learning,interactive
+STU0084,John Allen,History,75.0,artificial intelligence,interactive
+STU0084,John Allen,Mathematics,68.0,artificial intelligence,interactive
+STU0084,John Allen,History,81.0,artificial intelligence,interactive
+STU0085,Scarlett Martinez,Physics,91.0,data science,interactive
+STU0085,Scarlett Martinez,Data Science,96.0,data science,interactive
+STU0085,Scarlett Martinez,Chemistry,42.0,data science,interactive
+STU0085,Scarlett Martinez,Statistics,86.0,data science,interactive
+STU0085,Scarlett Martinez,Chemistry,63.0,data science,interactive
+STU0085,Scarlett Martinez,Computer Science,64.0,data science,interactive
+STU0086,Luke Brown,Data Science,46.0,cloud computing,video
+STU0086,Luke Brown,Machine Learning,58.0,cloud computing,video
+STU0086,Luke Brown,History,95.0,cloud computing,video
+STU0086,Luke Brown,Physics,77.0,cloud computing,video
+STU0086,Luke Brown,Data Science,59.0,cloud computing,video
+STU0087,Isabella Garcia,Machine Learning,81.0,cybersecurity,ebook
+STU0087,Isabella Garcia,Chemistry,82.0,cybersecurity,ebook
+STU0087,Isabella Garcia,English,45.0,cybersecurity,ebook
+STU0087,Isabella Garcia,Machine Learning,72.0,cybersecurity,ebook
+STU0087,Isabella Garcia,Data Science,59.0,cybersecurity,ebook
+STU0087,Isabella Garcia,Biology,61.0,cybersecurity,ebook
+STU0088,Charlotte Anderson,Physics,58.0,web development,pdf
+STU0088,Charlotte Anderson,Physics,72.0,web development,pdf
+STU0088,Charlotte Anderson,English,42.0,web development,pdf
+STU0088,Charlotte Anderson,History,48.0,web development,pdf
+STU0088,Charlotte Anderson,Chemistry,50.0,web development,pdf
+STU0088,Charlotte Anderson,History,91.0,web development,pdf
+STU0089,Olivia Clark,Statistics,79.0,cloud computing,pdf
+STU0089,Olivia Clark,Statistics,54.0,cloud computing,pdf
+STU0089,Olivia Clark,Computer Science,91.0,cloud computing,pdf
+STU0089,Olivia Clark,Biology,63.0,cloud computing,pdf
+STU0089,Olivia Clark,History,68.0,cloud computing,pdf
+STU0089,Olivia Clark,Computer Science,89.0,cloud computing,pdf
+STU0090,Mia Gonzalez,Mathematics,81.0,web development,article
+STU0090,Mia Gonzalez,Data Science,75.0,web development,article
+STU0090,Mia Gonzalez,English,94.0,web development,article
+STU0090,Mia Gonzalez,Physics,88.0,web development,article
+STU0090,Mia Gonzalez,Statistics,97.0,web development,article
+STU0090,Mia Gonzalez,Machine Learning,45.0,web development,article
+STU0091,Avery Thompson,Mathematics,83.0,data science,interactive
+STU0091,Avery Thompson,Machine Learning,45.0,data science,interactive
+STU0091,Avery Thompson,Mathematics,71.0,DATA SCIENCE,interactive
+STU0091,Avery Thompson,Data Science,100.0,data science,interactive
+STU0092,Ella Rodriguez,History,40.0,data analytics,interactive
+STU0092,Ella Rodriguez,Mathematics,56.0,data analytics,interactive
+STU0092,Ella Rodriguez,Chemistry,75.0,data analytics,interactive
+STU0092,Ella Rodriguez,History,73.0,data analytics,interactive
+STU0092,Ella Rodriguez,Computer Science,55.0,data analytics,interactive
+STU0093,Lucas Clark,Physics,93.0,data analytics,video
+STU0093,Lucas Clark,History,,data analytics,video
+STU0093,Lucas Clark,English,76.0,data analytics,video
+STU0094,Evelyn Ramirez,Data Science,74.0,data science,ebook
+STU0094,Evelyn Ramirez,Physics,73.0,DATA SCIENCE,ebook
+STU0094,Evelyn Ramirez,Physics,73.0,data science,ebook
+STU0094,Evelyn Ramirez,English,,data science,ebook
+STU0095,Olivia Harris,Mathematics,62.0,cloud computing,article
+STU0095,Olivia Harris,Data Science,55.0,cloud computing,article
+STU0095,Olivia Harris,Physics,89.0,cloud computing,article
+STU0095,Olivia Harris,Data Science,,cloud computing,article
+STU0095,Olivia Harris,English,61.0,cloud computing,article
+STU0095,Olivia Harris,Chemistry,93.0,cloud computing,article
+STU0096,Lily Walker,Physics,85.0,web development,pdf
+STU0096,Lily Walker,Statistics,42.0,web development,pdf
+STU0096,Lily Walker,Mathematics,90.0,web development,pdf
+STU0096,Lily Walker,Mathematics,60.0,web development,pdf
+STU0096,Lily Walker,English,65.0,web development,pdf
+STU0096,Lily Walker,English,70.0,web development,pdf
+STU0097,Evelyn Thompson,Computer Science,47.0,data science,article
+STU0097,Evelyn Thompson,Machine Learning,96.0,data science,article
+STU0097,Evelyn Thompson,Statistics,100.0,data science,article
+STU0097,Evelyn Thompson,Chemistry,71.0,data science,article
+STU0098,Carter Moore,Physics,67.0,machine learning,interactive
+STU0098,Carter Moore,Chemistry,74.0,machine learning,interactive
+STU0098,Carter Moore,Physics,45.0,machine learning,interactive
+STU0098,Carter Moore,Computer Science,76.0,machine learning,interactive
+STU0098,Carter Moore,Machine Learning,67.0,machine learning,interactive
+STU0099,Aubrey Thompson,Mathematics,44.0,artificial intelligence,article
+STU0099,Aubrey Thompson,Machine Learning,63.0,artificial intelligence,article
+STU0099,Aubrey Thompson,Chemistry,,artificial intelligence,article
+STU0100,Olivia Rodriguez,Data Science,79.0,machine learning,pdf
+STU0100,Olivia Rodriguez,Mathematics,78.0,MACHINE LEARNING,pdf
+STU0100,Olivia Rodriguez,Statistics,100.0,machine learning,pdf
+STU0100,Olivia Rodriguez,Statistics,88.0,machine learning,pdf
+STU0100,Olivia Rodriguez,Chemistry,73.0,machine learning,pdf
+STU0100,Olivia Rodriguez,Data Science,95.0,machine learning,pdf
+STU0067,Noah Perez,English,53.0,mobile development,pdf
+STU0010,Ava Rodriguez,History,67.0,WEB DEVELOPMENT,interactive
+STU0088,Charlotte Anderson,English,42.0,web development,pdf
+STU0091,Avery Thompson,Mathematics,71.0,data science,interactive
+STU0036,Lily Taylor,Computer Science,46.0,cloud computing,pdf
+STU0057,Lucas Jackson,Physics,68.0,mobile development,video
+STU0054,Emily Perez,Statistics,85.0,general studies,ebook
+STU0024,Harper Lopez,Physics,78.0,cybersecurity,video
+STU0089,Olivia Clark,History,68.0,cloud computing,pdf
+STU0008,Grayson Perez,Machine Learning,,machine learning,article

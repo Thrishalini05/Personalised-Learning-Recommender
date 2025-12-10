@@ -1,0 +1,481 @@
+student_id,name,subject,score,interest_area,preferred_format
+STU0459,Kavya Bhat,Machine Learning,24.0,cloud computing,pdf
+STU0407,Nisha Agarwal,Computer Science,83.0,game development,video
+STU0037,Gayatri Mittal,Sociology,,iot,video
+STU0275,Reyansh Balakrishnan,Mathematics,80.0,game development,ebook
+STU0152,Krishna Dutta,Machine Learning,42.0,cloud computing,ebook
+STU0033,Vani Bansal,History,,cybersecurity,ebook
+STU0328,Kiara Pai,Business,30.0,artificial intelligence,interactive
+STU0473,Shanaya Nair,Mathematics,20.0,data science,interactive
+STU0196,Shaurya Verma,Chemistry,58.0,mobile development,ebook
+STU0225,Harsh Sinha,Business,92.0,blockchain,ebook
+STU0383,Shaurya Choudhury,Data Science,28.0,general studies,ebook
+STU0400,Aarohi Kumar,Sociology,40.0,iot,article
+STU0286,Sara Mittal,English,59.0,blockchain,video
+STU0484,Diya Desai,Chemistry,58.0,cloud computing,ebook
+STU0322,Jai Menon,Data Science,98.0,general studies,interactive
+STU0049,Shivansh Pai,Biology,,artificial intelligence,video
+STU0198,Aarav Ghosh,Biology,63.0,general studies,video
+STU0235,Swati Nair,Business,59.0,artificial intelligence,article
+STU0190,Manish Shetty,Sociology,82.0,cloud computing,pdf
+STU0063,Pari D'Souza,Mathematics,91.0,cybersecurity,interactive
+STU0213,Riya Kamath,Economics,64.0,general studies,article
+STU0495,Aarohi Bhatia,Biology,53.0,data analytics,video
+STU0026,Ganesh Rao,Statistics,51.0,game development,video
+STU0439,Kunal Reddy,Economics,75.0,general studies,interactive
+STU0405,Ishita Kulkarni,Sociology,54.0,data science,ebook
+STU0187,Arjun Sinha,Mathematics,63.0,game development,ebook
+STU0457,Aadhya Mishra,Computer Science,55.0,machine learning,ebook
+STU0132,Sai Rodrigues,Geography,55.0,iot,interactive
+STU0255,Madhuri Malhotra,Data Science,89.0,iot,article
+STU0500,Aryan Mukherjee,Statistics,29.0,mobile development,article
+STU0218,Rahul Prasad,Chemistry,66.0,artificial intelligence,article
+STU0246,Meera Rajan,Computer Science,89.0,blockchain,ebook
+STU0397,Tanmay Fernandes,Geography,48.0,artificial intelligence,article
+STU0012,Omkar Desai,Economics,30.0,data science,ebook
+STU0098,Divya Sethi,Mathematics,84.0,general studies,pdf
+STU0064,Krishna Gandhi,Chemistry,,general studies,interactive
+STU0389,Sara Rodrigues,Machine Learning,51.0,artificial intelligence,article
+STU0477,Nisha Nair,Machine Learning,69.0,machine learning,article
+STU0009,Arnav Malhotra,Economics,77.0,data science,ebook
+STU0343,Aanya Mishra,Geography,86.0,machine learning,video
+STU0475,Aarohi Roy,History,93.0,machine learning,article
+STU0319,Vihaan Sethi,Chemistry,78.0,software engineering,interactive
+STU0301,Avni Shah,Biology,56.0,data analytics,ebook
+STU0467,Vihaan Agarwal,Computer Science,54.0,ui/ux design,video
+STU0498,Harsh Mittal,Sociology,76.0,data analytics,video
+STU0445,Pallavi Arora,Geography,21.0,general studies,interactive
+STU0276,Kavya Chatterjee,Economics,80.0,machine learning,article
+STU0092,Uday Shah,Sociology,42.0,data analytics,ebook
+STU0082,Aadhya Subramanian,Sociology,82.0,cloud computing,ebook
+STU0401,Pooja Sethi,English,78.0,cloud computing,interactive
+STU0095,Kiara Tripathi,History,84.0,blockchain,article
+STU0232,Kabir Naidu,English,28.0,blockchain,video
+STU0468,Sachin Kamath,Physics,55.0,web development,ebook
+STU0248,Aarav Joshi,Machine Learning,44.0,devops,article
+STU0202,Jai Pillai,Physics,88.0,artificial intelligence,ebook
+STU0415,Dhruv Prasad,Machine Learning,87.0,data analytics,ebook
+STU0046,Meera Sequeira,Chemistry,93.0,iot,article
+STU0252,Lata Krishnan,Economics,95.0,cybersecurity,video
+STU0211,Myra Menon,Computer Science,87.0,web development,video
+STU0371,Pallavi Bhat,Economics,98.0,cybersecurity,pdf
+STU0086,Aditya Chopra,Geography,24.0,cloud computing,video
+STU0231,Ananya Chatterjee,Economics,71.0,game development,interactive
+STU0341,Vivaan Dutta,English,63.0,ui/ux design,pdf
+STU0058,Nikhil Sen,Geography,63.0,devops,ebook
+STU0043,Navya Nair,Geography,87.0,mobile development,ebook
+STU0330,Atharv Krishnan,Mathematics,43.0,devops,interactive
+STU0295,Saanvi Gupta,Mathematics,64.0,general studies,ebook
+STU0442,Meera Bose,Geography,40.0,game development,video
+STU0496,Vani Desai,Sociology,74.0,iot,video
+STU0438,Aadhya Mittal,Chemistry,77.0,iot,video
+STU0460,Chitra Mukherjee,Computer Science,34.0,general studies,video
+STU0041,Aadhya Chatterjee,Data Science,82.0,blockchain,interactive
+STU0303,Tanvi Bose,Sociology,61.0,cybersecurity,interactive
+STU0443,Aadhya Malhotra,Machine Learning,,cybersecurity,article
+STU0382,Ravi Gupta,Geography,54.0,cloud computing,article
+STU0354,Dhruv Das,Geography,76.0,ui/ux design,video
+STU0444,Harsh Choudhury,Business,89.0,iot,interactive
+STU0326,Lata Prasad,Psychology,29.0,data analytics,article
+STU0221,Dhruv Agarwal,English,90.0,ui/ux design,video
+STU0431,Gayatri Mukherjee,Data Science,59.0,data science,video
+STU0214,Shreya Rodrigues,History,90.0,iot,interactive
+STU0194,Advait Dutta,Geography,25.0,mobile development,interactive
+STU0312,Jai Balakrishnan,Mathematics,73.0,iot,article
+STU0228,Aarohi Reddy,Data Science,49.0,iot,video
+STU0216,Shaurya Shah,Mathematics,83.0,cybersecurity,pdf
+STU0159,Ramesh Choudhury,Data Science,67.0,blockchain,article
+STU0085,Reyansh Sethi,Biology,60.0,cloud computing,article
+STU0413,Sneha Krishnan,Business,79.0,cybersecurity,video
+STU0172,Neha Das,Chemistry,,artificial intelligence,pdf
+STU0059,Ayaan Sethi,Physics,89.0,game development,video
+STU0209,Saanvi Chopra,Machine Learning,65.0,general studies,ebook
+STU0073,Kavya Chopra,Economics,78.0,ui/ux design,ebook
+STU0454,Madhuri Shah,Biology,62.0,game development,interactive
+STU0056,Kunal Naidu,Chemistry,74.0,iot,article
+STU0258,Lata Nair,Machine Learning,70.0,data analytics,ebook
+STU0340,Aditi Balakrishnan,Chemistry,70.0,devops,article
+STU0357,Sneha Bhat,Business,79.0,mobile development,ebook
+STU0113,Ganesh Kapoor,Business,37.0,artificial intelligence,article
+STU0157,Sneha Verma,Biology,35.0,web development,pdf
+STU0147,Aarav Rodrigues,Mathematics,90.0,blockchain,ebook
+STU0489,Vedant Sequeira,Business,37.0,cybersecurity,video
+STU0134,Advait Venkatesh,Physics,96.0,ui/ux design,video
+STU0019,Divya Sen,Physics,69.0,blockchain,pdf
+STU0488,Aadhya Balakrishnan,Statistics,68.0,general studies,article
+STU0273,Aryan Sethi,Statistics,59.0,machine learning,pdf
+STU0038,Atharv Goyal,Economics,74.0,machine learning,pdf
+STU0493,Ganesh Shah,Business,87.0,web development,ebook
+STU0362,Aryan Kumar,Psychology,54.0,web development,article
+STU0265,Karthik Swamy,Chemistry,78.0,general studies,video
+STU0050,Uday Jain,Business,20.0,web development,ebook
+STU0458,Karthik Jain,Biology,26.0,devops,pdf
+STU0456,Angel Rao,Machine Learning,77.0,software engineering,interactive
+STU0332,Chitra Chopra,Chemistry,51.0,blockchain,interactive
+STU0032,Shreya Gupta,Mathematics,78.0,game development,video
+STU0409,Bhavana Sinha,History,38.0,mobile development,ebook
+STU0386,Pallavi Naidu,Data Science,100.0,blockchain,pdf
+STU0274,Varun Bansal,History,59.0,cloud computing,interactive
+STU0224,Rahul Das,Mathematics,29.0,data analytics,video
+STU0123,Aanya Gupta,Computer Science,74.0,blockchain,pdf
+STU0122,Myra Sen,Statistics,67.0,data analytics,interactive
+STU0317,Ramesh Kapoor,Chemistry,36.0,software engineering,video
+STU0141,Gayatri Rodrigues,Business,93.0,devops,video
+STU0318,Pallavi Bose,Machine Learning,85.0,game development,article
+STU0396,Omkar Mukherjee,History,90.0,mobile development,pdf
+STU0163,Shivansh Iyer,Chemistry,98.0,mobile development,article
+STU0087,Sachin Arora,English,85.0,web development,interactive
+STU0151,Krishna Prasad,Machine Learning,74.0,game development,video
+STU0121,Aanya Pillai,Chemistry,65.0,data analytics,ebook
+STU0463,Hari Bose,Geography,,artificial intelligence,article
+STU0161,Swati Hegde,English,43.0,mobile development,article
+STU0124,Sai Ghosh,History,67.0,cloud computing,ebook
+STU0293,Jaya Jain,Physics,93.0,data science,video
+STU0399,Aadhya Tripathi,Statistics,81.0,devops,ebook
+STU0344,Swati Sen,Psychology,81.0,web development,interactive
+STU0261,Shanaya Mishra,Chemistry,80.0,artificial intelligence,ebook
+STU0297,Advait Kulkarni,Psychology,100.0,web development,pdf
+STU0440,Pari Das,History,50.0,artificial intelligence,pdf
+STU0316,Manish Kamath,Physics,75.0,machine learning,interactive
+STU0348,Rudra Choudhury,English,89.0,data science,ebook
+STU0171,Chitra Verma,Mathematics,81.0,game development,pdf
+STU0238,Zara Kamath,Economics,52.0,software engineering,interactive
+STU0462,Shaurya Bose,Business,60.0,iot,ebook
+STU0034,Lakshmi Kulkarni,Physics,84.0,devops,pdf
+STU0022,Nisha Jain,Geography,80.0,ui/ux design,video
+STU0464,Ravi Tripathi,History,52.0,mobile development,video
+STU0392,Arnav Venkatesh,Geography,82.0,blockchain,interactive
+STU0093,Ganesh Sharma,Statistics,96.0,cybersecurity,interactive
+STU0461,Aadhya Mehta,Physics,79.0,cybersecurity,interactive
+STU0315,Madhuri Jain,Physics,72.0,cybersecurity,ebook
+STU0351,Riya Sinha,Geography,86.0,artificial intelligence,video
+STU0120,Pankaj D'Souza,Chemistry,59.0,software engineering,ebook
+STU0314,Vani Kumar,Economics,65.0,data analytics,ebook
+STU0111,Tanmay Kamath,Business,67.0,artificial intelligence,video
+STU0174,Aadhya Chopra,Statistics,78.0,game development,video
+STU0201,Yamini Mishra,Data Science,55.0,general studies,pdf
+STU0166,Hari Venkatesh,Geography,80.0,general studies,ebook
+STU0102,Arjun Desai,Economics,46.0,ui/ux design,pdf
+STU0036,Ishaan Kapoor,Business,20.0,cybersecurity,article
+STU0173,Kavya Krishnan,Machine Learning,50.0,devops,video
+STU0088,Aadhya Dubey,Psychology,100.0,cloud computing,article
+STU0465,Nikhil Iyer,English,76.0,game development,interactive
+STU0207,Arjun Sharma,Computer Science,86.0,devops,pdf
+STU0139,Shaurya Nair,Machine Learning,58.0,machine learning,pdf
+STU0051,Harsh Joshi,Biology,85.0,devops,video
+STU0349,Tanvi Mittal,Statistics,69.0,machine learning,ebook
+STU0390,Saanvi Roy,Geography,55.0,blockchain,video
+STU0288,Nisha Choudhury,Statistics,60.0,data science,article
+STU0352,Aanya Sequeira,Statistics,90.0,ui/ux design,ebook
+STU0045,Nikhil Venkatesh,History,73.0,iot,pdf
+STU0449,Sara Tripathi,Physics,100.0,mobile development,article
+STU0491,Kavya Mishra,Geography,57.0,mobile development,article
+STU0236,Sachin Pai,Statistics,62.0,artificial intelligence,interactive
+STU0203,Aarohi Ghosh,Business,81.0,data analytics,pdf
+STU0010,Kamala Das,Geography,50.0,machine learning,video
+STU0104,Pallavi Malhotra,Geography,63.0,cybersecurity,interactive
+STU0192,Sneha Dutta,Mathematics,100.0,game development,pdf
+STU0206,Kavya Fernandes,Computer Science,83.0,ui/ux design,ebook
+STU0309,Pankaj Ghosh,Sociology,69.0,artificial intelligence,pdf
+STU0429,Karthik Goyal,Chemistry,91.0,web development,pdf
+STU0287,Jai Kulkarni,Chemistry,70.0,data analytics,article
+STU0329,Navya Reddy,Geography,,ui/ux design,interactive
+STU0184,Ishita Reddy,Business,64.0,machine learning,pdf
+STU0205,Deepak Krishnan,Sociology,83.0,mobile development,article
+STU0485,Tanmay Bose,Psychology,80.0,software engineering,article
+STU0432,Shivansh Jain,English,73.0,data science,ebook
+STU0427,Aarav Das,Computer Science,92.0,cloud computing,ebook
+STU0145,Sneha Rodrigues,Biology,67.0,mobile development,interactive
+STU0476,Omkar Chatterjee,Mathematics,84.0,general studies,pdf
+STU0441,Sneha Ghosh,Sociology,70.0,data science,ebook
+STU0421,Aadhya Sethi,Mathematics,53.0,data science,article
+STU0100,Kabir Dutta,English,59.0,general studies,pdf
+STU0243,Hari Sharma,Statistics,91.0,data analytics,interactive
+STU0223,Aadhya Pillai,Statistics,87.0,game development,video
+STU0466,Krishna Sinha,Mathematics,,iot,article
+STU0040,Kamala Nair,Physics,100.0,data analytics,video
+STU0131,Omkar Das,Statistics,80.0,data science,pdf
+STU0106,Angel Reddy,Psychology,62.0,cloud computing,interactive
+STU0339,Dhruv Joshi,Statistics,79.0,game development,pdf
+STU0127,Vedant Mittal,Computer Science,,data analytics,video
+STU0490,Ayaan Swamy,Data Science,89.0,software engineering,ebook
+STU0250,Kunal Arora,Statistics,45.0,machine learning,interactive
+STU0435,Sachin Pandey,Geography,55.0,artificial intelligence,interactive
+STU0186,Pallavi Gandhi,Sociology,93.0,software engineering,video
+STU0311,Jaya Menon,Machine Learning,65.0,cybersecurity,ebook
+STU0455,Pari Balakrishnan,Machine Learning,77.0,mobile development,ebook
+STU0425,Diya Balakrishnan,History,60.0,data science,pdf
+STU0417,Shreya Kumar,Data Science,77.0,cloud computing,video
+STU0308,Reyansh Swamy,Data Science,89.0,data analytics,video
+STU0380,Diya Pillai,Physics,32.0,mobile development,video
+STU0125,Tanmay Shetty,Geography,67.0,mobile development,interactive
+STU0135,Ishita Sharma,Statistics,90.0,data science,video
+STU0320,Karthik Arora,Computer Science,51.0,iot,pdf
+STU0136,Ayaan Ghosh,Psychology,45.0,cloud computing,video
+STU0270,Kiara Verma,Business,96.0,ui/ux design,interactive
+STU0472,Reyansh Mehta,Physics,82.0,mobile development,ebook
+STU0378,Diya Venkatesh,Biology,57.0,iot,article
+STU0105,Pari Kumar,Sociology,72.0,software engineering,ebook
+STU0180,Vihaan Pereira,Psychology,,artificial intelligence,interactive
+STU0200,Kabir Prasad,Computer Science,27.0,ui/ux design,ebook
+STU0338,Aryan Mishra,Biology,83.0,machine learning,pdf
+STU0497,Deepak Iyer,Biology,70.0,ui/ux design,video
+STU0345,Zara Naidu,Business,72.0,ui/ux design,interactive
+STU0234,Sai Roy,Biology,49.0,cybersecurity,interactive
+STU0281,Ganesh Jain,Chemistry,94.0,cloud computing,interactive
+STU0020,Chitra Ghosh,Business,92.0,cybersecurity,interactive
+STU0052,Kiara Mishra,Business,80.0,mobile development,ebook
+STU0149,Sachin Agarwal,Physics,62.0,machine learning,video
+STU0346,Shivansh Joshi,Statistics,97.0,cloud computing,article
+STU0156,Zara Venkatesh,History,27.0,game development,article
+STU0259,Sai Chopra,Economics,51.0,ui/ux design,ebook
+STU0398,Aarohi D'Souza,Psychology,,blockchain,interactive
+STU0028,Shaurya Bansal,Machine Learning,54.0,cloud computing,interactive
+STU0217,Hari Hegde,Biology,86.0,artificial intelligence,video
+STU0299,Chitra Jain,History,20.0,general studies,ebook
+STU0284,Deepak Dubey,Sociology,95.0,machine learning,interactive
+STU0372,Riya Malhotra,Psychology,78.0,iot,video
+STU0168,Diya Choudhury,Mathematics,81.0,artificial intelligence,article
+STU0070,Avni Kamath,Data Science,96.0,data analytics,video
+STU0247,Rohan Goyal,History,21.0,devops,video
+STU0313,Anjali Agarwal,Business,56.0,data analytics,video
+STU0280,Varun Malhotra,Statistics,82.0,web development,video
+STU0195,Karthik Tripathi,Computer Science,79.0,artificial intelligence,ebook
+STU0428,Tanvi Gupta,Sociology,70.0,blockchain,interactive
+STU0271,Arnav Dubey,Psychology,53.0,mobile development,video
+STU0006,Arnav Bhatia,Physics,58.0,artificial intelligence,ebook
+STU0109,Amar Shetty,Psychology,,machine learning,article
+STU0116,Vani Naidu,Computer Science,,general studies,pdf
+STU0242,Rudra D'Souza,Business,,cloud computing,ebook
+STU0101,Kabir Swamy,Biology,71.0,data analytics,video
+STU0097,Arnav Pereira,Chemistry,77.0,data analytics,video
+STU0065,Reyansh Mishra,Chemistry,77.0,iot,ebook
+STU0342,Pankaj Reddy,Chemistry,99.0,data science,ebook
+STU0069,Vihaan Jain,Mathematics,84.0,artificial intelligence,ebook
+STU0256,Vedant Prasad,History,82.0,artificial intelligence,video
+STU0083,Deepak Desai,Computer Science,50.0,software engineering,article
+STU0406,Kamala Joshi,Psychology,,iot,pdf
+STU0395,Ganesh Chopra,Data Science,32.0,data analytics,ebook
+STU0364,Diya Verma,Statistics,45.0,general studies,video
+STU0333,Aanya Verma,Business,75.0,machine learning,pdf
+STU0089,Zara Das,English,87.0,cybersecurity,interactive
+STU0360,Aadhya Shetty,History,,data science,article
+STU0062,Ishaan Chatterjee,Mathematics,78.0,software engineering,ebook
+STU0434,Shivansh Fernandes,Physics,81.0,devops,article
+STU0193,Lakshmi Ghosh,Physics,76.0,web development,interactive
+STU0014,Ananya Pai,English,90.0,machine learning,pdf
+STU0374,Avni Rao,Computer Science,56.0,data analytics,video
+STU0148,Jai Desai,Physics,84.0,mobile development,video
+STU0448,Priya Desai,Business,90.0,data science,pdf
+STU0290,Tanmay Kumar,Psychology,74.0,software engineering,pdf
+STU0469,Ayaan Pandey,Biology,87.0,data science,pdf
+STU0055,Madhuri Joshi,Sociology,,artificial intelligence,article
+STU0369,Pari Agarwal,Business,64.0,general studies,video
+STU0367,Chitra Bose,Business,55.0,mobile development,ebook
+STU0096,Pallavi Desai,Chemistry,53.0,blockchain,ebook
+STU0167,Rahul Naidu,Geography,56.0,devops,video
+STU0307,Rudra Verma,Machine Learning,74.0,general studies,article
+STU0450,Swati Bhatia,Biology,38.0,game development,video
+STU0165,Shreya Khanna,Business,51.0,iot,pdf
+STU0212,Krishna Gupta,Machine Learning,52.0,cybersecurity,ebook
+STU0266,Anika Prasad,Biology,,cybersecurity,interactive
+STU0029,Kiara Jain,Mathematics,82.0,iot,interactive
+STU0244,Bhavana Gandhi,Machine Learning,42.0,cloud computing,video
+STU0160,Jai Das,Chemistry,71.0,blockchain,article
+STU0215,Chitra Swamy,Machine Learning,22.0,blockchain,article
+STU0091,Amar Dubey,Machine Learning,70.0,blockchain,video
+STU0129,Pari Pai,Business,,cybersecurity,pdf
+STU0081,Rohan Pandey,Computer Science,78.0,ui/ux design,ebook
+STU0356,Vivaan Mehta,Geography,,data analytics,ebook
+STU0402,Omkar Fernandes,Business,66.0,web development,pdf
+STU0176,Pranav Choudhury,Mathematics,87.0,cloud computing,video
+STU0426,Ishita Goyal,Psychology,,general studies,ebook
+STU0324,Shanaya Pandey,Biology,47.0,machine learning,pdf
+STU0153,Rudra Desai,Mathematics,90.0,iot,pdf
+STU0210,Riya Roy,Geography,70.0,web development,pdf
+STU0024,Tanvi Rodrigues,History,86.0,blockchain,video
+STU0388,Aarohi Bansal,Psychology,,game development,video
+STU0481,Uday Kamath,Business,20.0,data science,video
+STU0480,Vihaan Subramanian,Geography,53.0,game development,interactive
+STU0114,Aanya Balakrishnan,Sociology,30.0,artificial intelligence,video
+STU0164,Meera Bhatia,Biology,50.0,data science,video
+STU0327,Anika Shah,Statistics,65.0,devops,pdf
+STU0321,Angel Sen,Sociology,73.0,mobile development,interactive
+STU0306,Aryan Iyer,Mathematics,55.0,game development,article
+STU0483,Meera Shah,Machine Learning,37.0,cybersecurity,video
+STU0071,Arnav Choudhury,Biology,75.0,iot,interactive
+STU0262,Manish Goyal,Biology,71.0,general studies,video
+STU0219,Angel Balakrishnan,Business,51.0,mobile development,video
+STU0419,Madhuri Mehta,Statistics,69.0,machine learning,interactive
+STU0146,Lata Sethi,Data Science,85.0,software engineering,video
+STU0047,Jai Bose,Geography,85.0,artificial intelligence,article
+STU0015,Rahul Sen,Mathematics,95.0,devops,article
+STU0237,Bhavana Prasad,Psychology,62.0,blockchain,article
+STU0376,Madhuri Prasad,Biology,82.0,web development,ebook
+STU0208,Reyansh Rajan,Machine Learning,42.0,cybersecurity,pdf
+STU0031,Pranav Desai,Economics,56.0,blockchain,interactive
+STU0291,Ishaan Desai,Statistics,69.0,blockchain,interactive
+STU0158,Harsh Sequeira,Data Science,63.0,game development,interactive
+STU0412,Swati Kamath,Physics,88.0,cybersecurity,ebook
+STU0323,Aditi Kapoor,Business,60.0,artificial intelligence,pdf
+STU0451,Pranav Arora,History,62.0,blockchain,ebook
+STU0300,Reyansh Pereira,Data Science,72.0,mobile development,ebook
+STU0144,Divya Hegde,Business,23.0,iot,video
+STU0067,Ananya Pereira,English,56.0,data science,interactive
+STU0423,Atharv Gupta,English,71.0,devops,video
+STU0239,Ganesh Tripathi,Sociology,60.0,general studies,interactive
+STU0486,Ayaan Mittal,Mathematics,48.0,iot,article
+STU0017,Myra Swamy,Economics,49.0,devops,pdf
+STU0331,Krishna Krishnan,English,78.0,software engineering,article
+STU0053,Zara Singh,Psychology,34.0,ui/ux design,video
+STU0130,Aanya Kapoor,Computer Science,88.0,iot,pdf
+STU0084,Anika Chopra,History,,data science,interactive
+STU0169,Ayaan Rajan,Biology,57.0,blockchain,video
+STU0229,Vihaan Sen,Biology,75.0,blockchain,interactive
+STU0185,Navya Kapoor,Mathematics,94.0,data science,interactive
+STU0285,Shanaya Reddy,Chemistry,36.0,machine learning,interactive
+STU0005,Sachin Desai,Sociology,85.0,devops,interactive
+STU0137,Aarav Pereira,English,,artificial intelligence,video
+STU0282,Ramesh Menon,Statistics,77.0,blockchain,interactive
+STU0222,Karthik Pai,Business,88.0,data science,ebook
+STU0060,Ramesh Krishnan,English,62.0,cloud computing,pdf
+STU0068,Nikhil D'Souza,Business,,game development,interactive
+STU0269,Ayaan Mehta,Data Science,75.0,iot,video
+STU0162,Uday Das,Biology,87.0,machine learning,pdf
+STU0325,Aarav Tripathi,Statistics,55.0,iot,ebook
+STU0254,Sneha Iyer,Statistics,79.0,machine learning,interactive
+STU0025,Krishna Das,Machine Learning,26.0,artificial intelligence,pdf
+STU0066,Swati Mittal,History,64.0,data analytics,article
+STU0061,Harsh Rodrigues,Sociology,90.0,iot,interactive
+STU0076,Advait Agarwal,Statistics,40.0,iot,article
+STU0487,Myra Ghosh,Chemistry,62.0,general studies,video
+STU0268,Bhavana Iyer,Sociology,79.0,artificial intelligence,ebook
+STU0035,Rohan Reddy,Computer Science,70.0,mobile development,ebook
+STU0296,Ayaan Joshi,Computer Science,95.0,game development,pdf
+STU0099,Vivaan Swamy,Mathematics,,devops,interactive
+STU0336,Rahul Sinha,Data Science,85.0,data science,video
+STU0230,Varun Sinha,Machine Learning,69.0,software engineering,ebook
+STU0366,Anjali Swamy,Chemistry,60.0,software engineering,interactive
+STU0294,Riya Pai,Machine Learning,58.0,blockchain,pdf
+STU0039,Pankaj Shetty,Statistics,50.0,software engineering,ebook
+STU0272,Avni Dutta,Economics,84.0,mobile development,article
+STU0310,Aditi Kamath,Statistics,58.0,web development,ebook
+STU0422,Jaya Kumar,Sociology,80.0,cybersecurity,video
+STU0492,Pari Khanna,Business,,mobile development,article
+STU0057,Vihaan Nair,Physics,67.0,web development,ebook
+STU0188,Karthik Kulkarni,Chemistry,68.0,software engineering,article
+STU0335,Suresh Bose,Chemistry,32.0,ui/ux design,article
+STU0177,Lata Mukherjee,Computer Science,57.0,software engineering,article
+STU0013,Rahul Dutta,Geography,66.0,blockchain,article
+STU0304,Neha Kapoor,Business,84.0,web development,article
+STU0154,Manish Tripathi,Machine Learning,64.0,data analytics,video
+STU0482,Priya Verma,Computer Science,43.0,game development,ebook
+STU0260,Aarohi Sethi,Business,,artificial intelligence,interactive
+STU0075,Arnav Jain,Machine Learning,67.0,iot,article
+STU0416,Aarohi Menon,Physics,79.0,cloud computing,video
+STU0403,Reyansh Khanna,Geography,75.0,data analytics,pdf
+STU0379,Lata Jain,Computer Science,54.0,blockchain,interactive
+STU0128,Aditi Sen,Physics,33.0,data analytics,video
+STU0420,Navya Prasad,History,61.0,cybersecurity,article
+STU0103,Ramesh Agarwal,Statistics,67.0,cloud computing,ebook
+STU0418,Shaurya Mittal,Data Science,52.0,devops,interactive
+STU0387,Pankaj Shah,Business,75.0,software engineering,interactive
+STU0384,Bhavana D'Souza,Geography,35.0,software engineering,interactive
+STU0350,Pankaj Bhatia,Computer Science,98.0,machine learning,article
+STU0474,Uday Mittal,Data Science,,data analytics,article
+STU0370,Rohan Pillai,Data Science,54.0,data analytics,pdf
+STU0003,Omkar Shetty,Mathematics,29.0,devops,ebook
+STU0381,Madhuri Menon,Physics,77.0,blockchain,pdf
+STU0391,Pranav Pai,Psychology,,artificial intelligence,pdf
+STU0181,Harsh Krishnan,Business,,general studies,video
+STU0189,Madhuri Das,Biology,70.0,mobile development,video
+STU0404,Yamini Sequeira,Geography,91.0,web development,interactive
+STU0002,Sara Kulkarni,Machine Learning,,data analytics,ebook
+STU0021,Ayaan Goyal,Sociology,98.0,artificial intelligence,ebook
+STU0471,Navya Desai,Statistics,51.0,web development,interactive
+STU0119,Divya Pillai,Statistics,87.0,cloud computing,article
+STU0191,Diya Roy,English,41.0,data science,ebook
+STU0018,Ishita Sethi,Mathematics,,devops,ebook
+STU0138,Ishaan Patel,Geography,99.0,ui/ux design,pdf
+STU0368,Aditi Goyal,English,87.0,web development,article
+STU0072,Jaya Rao,Data Science,61.0,cybersecurity,article
+STU0054,Ravi Bansal,Physics,85.0,data analytics,pdf
+STU0079,Aditi Nair,Economics,52.0,cybersecurity,pdf
+STU0385,Zara Krishnan,Data Science,51.0,ui/ux design,article
+STU0289,Omkar Rodrigues,History,37.0,iot,ebook
+STU0030,Omkar Kulkarni,Geography,77.0,artificial intelligence,pdf
+STU0347,Sneha Mittal,Economics,89.0,ui/ux design,article
+STU0112,Hari Rodrigues,History,62.0,mobile development,interactive
+STU0107,Sneha Prasad,Geography,52.0,cybersecurity,video
+STU0245,Ishaan Venkatesh,Machine Learning,55.0,cybersecurity,article
+STU0437,Advait Sequeira,Data Science,97.0,blockchain,pdf
+STU0118,Riya Kulkarni,Machine Learning,28.0,iot,interactive
+STU0433,Atharv Pandey,Computer Science,30.0,web development,video
+STU0183,Kamala Sharma,Mathematics,91.0,machine learning,article
+STU0453,Reyansh Reddy,History,87.0,iot,video
+STU0108,Angel Pereira,History,89.0,machine learning,article
+STU0267,Tanvi Sethi,Chemistry,63.0,data analytics,pdf
+STU0233,Ishita Choudhury,Psychology,79.0,machine learning,article
+STU0240,Chitra D'Souza,Psychology,89.0,data science,ebook
+STU0016,Aryan Fernandes,Geography,72.0,cloud computing,pdf
+STU0007,Diya Mukherjee,English,86.0,mobile development,pdf
+STU0044,Aanya Naidu,Physics,93.0,cybersecurity,interactive
+STU0279,Reyansh Jain,Biology,89.0,blockchain,interactive
+STU0143,Rohan Kapoor,Business,49.0,software engineering,pdf
+STU0199,Angel Krishnan,Statistics,82.0,web development,video
+STU0220,Gayatri Kumar,Physics,74.0,data science,article
+STU0478,Pankaj Mukherjee,Computer Science,76.0,cybersecurity,pdf
+STU0249,Myra Pereira,History,,blockchain,video
+STU0117,Pankaj Patel,Data Science,86.0,iot,video
+STU0499,Amar Joshi,Geography,85.0,devops,video
+STU0170,Rudra Malhotra,Business,74.0,cloud computing,interactive
+STU0090,Priya Gupta,English,80.0,devops,pdf
+STU0408,Omkar Dutta,Data Science,63.0,general studies,interactive
+STU0447,Priya Joshi,Chemistry,88.0,cybersecurity,interactive
+STU0305,Pankaj Pai,Machine Learning,82.0,blockchain,pdf
+STU0204,Ishaan Sethi,Statistics,83.0,devops,article
+STU0377,Harsh Fernandes,Chemistry,92.0,software engineering,interactive
+STU0264,Manish Mehta,Physics,67.0,game development,article
+STU0008,Aadhya Dutta,History,67.0,data analytics,ebook
+STU0355,Pari Pereira,Economics,58.0,mobile development,interactive
+STU0178,Kamala Sequeira,Economics,86.0,web development,ebook
+STU0011,Shreya Prasad,Machine Learning,56.0,mobile development,interactive
+STU0150,Pooja Rajan,Biology,81.0,ui/ux design,ebook
+STU0001,Harini Joshi,Economics,,data science,article
+STU0115,Uday Sequeira,Mathematics,97.0,iot,interactive
+STU0048,Myra Joshi,Statistics,92.0,web development,video
+STU0253,Chitra Fernandes,Statistics,59.0,cloud computing,ebook
+STU0004,Rudra Dubey,Machine Learning,27.0,blockchain,pdf
+STU0452,Kamala Goyal,English,60.0,artificial intelligence,interactive
+STU0074,Diya Chatterjee,Physics,82.0,artificial intelligence,article
+STU0302,Kabir Sethi,Chemistry,75.0,artificial intelligence,ebook
+STU0142,Deepika Chatterjee,Statistics,89.0,mobile development,article
+STU0094,Ramesh Naidu,History,97.0,machine learning,article
+STU0494,Vihaan Khanna,English,,ui/ux design,interactive
+STU0358,Aditi Subramanian,Computer Science,50.0,data science,pdf
+STU0361,Myra Kulkarni,Machine Learning,50.0,game development,ebook
+STU0292,Dhruv Rao,English,85.0,web development,interactive
+STU0365,Varun Verma,Geography,73.0,web development,article
+STU0197,Aarohi Khanna,Computer Science,,software engineering,ebook
+STU0257,Zara Pillai,History,68.0,cybersecurity,interactive
+STU0110,Ramesh Mittal,Sociology,88.0,cloud computing,article
+STU0226,Harini Bansal,Biology,78.0,game development,article
+STU0373,Divya Gandhi,Mathematics,,cloud computing,ebook
+STU0155,Anika Patel,Economics,59.0,artificial intelligence,article
+STU0411,Uday Venkatesh,Mathematics,57.0,cybersecurity,pdf
+STU0042,Pallavi D'Souza,Machine Learning,32.0,cybersecurity,pdf
+STU0277,Vedant Dutta,Data Science,,ui/ux design,video
+STU0410,Harini Naidu,Geography,,devops,pdf
+STU0446,Riya Das,Physics,75.0,general studies,interactive
+STU0027,Pankaj Bhat,Sociology,76.0,devops,ebook
+STU0126,Arnav Balakrishnan,Biology,,general studies,interactive
+STU0393,Advait Mehta,Biology,98.0,machine learning,article
+STU0337,Ishita Mukherjee,Sociology,98.0,devops,video
+STU0078,Myra Hegde,Geography,90.0,software engineering,video
+STU0283,Neha Chopra,Statistics,37.0,ui/ux design,video
+STU0353,Nisha Mehta,Business,61.0,ui/ux design,interactive
+STU0424,Priya Subramanian,Mathematics,66.0,mobile development,ebook
+STU0479,Riya Verma,Physics,86.0,ui/ux design,ebook
+STU0414,Sachin Bhat,Economics,,machine learning,video
+STU0263,Priya Bose,Geography,23.0,web development,ebook
+STU0175,Omkar Sinha,Mathematics,95.0,general studies,article
